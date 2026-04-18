@@ -13,11 +13,10 @@ The goal of this project is to analyze medical data and build a predictive model
 ## 📊 Features
 
 - Data Cleaning & Preprocessing
-- Exploratory Data Analysis (EDA)
-- Visualization (heatmap, histplot, boxplot, pairplot)
+- Visualization for understand relatioship between features using (heatmap,scatterplot, pairplot)
 - Feature Engineering
 - Model Training & Evaluation
-- Confusion Matrix & ROC-AUC Curve
+- Confusion Matrix
 - Prediction on new sample data
 
 ---
@@ -37,9 +36,9 @@ The goal of this project is to analyze medical data and build a predictive model
 ## 📈 Models Used
 
 - Logistic Regression
-- Decision Tree
+- SVM
 - Random Forest
-- (Add others if used)
+  with hypertuning to get best parameter value
 
 ---
 
@@ -47,7 +46,6 @@ The goal of this project is to analyze medical data and build a predictive model
 
 - Accuracy
 - Confusion Matrix
-- ROC-AUC Score
 
 ---
 📌 Results
